@@ -18,13 +18,13 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
 const path = Astro.url.pathname;
 const isHome = path === '/';
 
+const navCategories = categories.filter((c) => c.nav && c.name !== PHOTO_CATEGORY);
 const nav = [
   { href: '/', label: 'Home' },
-  // Categories marked "nav" in src/data/categories.json, in that order
-  ...categories.filter((c) => c.nav && c.name !== PHOTO_CATEGORY).map((c) => ({ href: categoryUrl(c.name), label: c.name })),
   { href: '/about/', label: 'About' },
-  { href: '/links/', label: 'Links' },
   { href: '/photos/', label: 'Photos' },
+  // Then the categories marked "nav" in src/data/categories.json, in that order, after a thin divider
+  ...navCategories.map((c, i) => ({ href: categoryUrl(c.name), label: c.name, divider: i === 0 })),
 ];
 const isCurrent = (href: string) => path === href || path === href.slice(0, -1);
 ---
@@ -63,7 +63,13 @@ const isCurrent = (href: string) => path === href || path === href.slice(0, -1);
         )}
         <p class="tagline">Ideas · Technology · Life</p>
         <nav aria-label="Main">
-          {nav.map((item) => <a href={item.href} aria-current={isCurrent(item.href) ? 'page' : undefined}>{item.label}</a>)}
+          {
+            nav.map((item) => (
+              <a href={item.href} class={item.divider ? 'after-divider' : undefined} aria-current={isCurrent(item.href) ? 'page' : undefined}>
+                {item.label}
+              </a>
+            ))
+          }
         </nav>
       </header>
 

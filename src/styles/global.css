@@ -96,6 +96,9 @@ img { max-width: 100%; height: auto; }
 .masthead nav a { color: var(--dek); padding: 4px 0 14px; border-bottom: 2px solid transparent; }
 .masthead nav a:hover { color: var(--ink); }
 .masthead nav a[aria-current="page"] { color: var(--ink); font-weight: 700; border-bottom-color: var(--ink); }
+/* Divider between Home/About/Photos and the categories: centred in a doubled gap, on the text's midline */
+.masthead nav a.after-divider { position: relative; margin-left: 26px; }
+.masthead nav a.after-divider::before { content: ""; position: absolute; left: -26px; top: calc(4px + 0.5lh - 7px); height: 14px; border-left: 1px solid var(--faint); opacity: .6; }
 
 /* Small uppercase labels: "FEATURED ESSAY", categories, section heads */
 .label {
@@ -167,8 +170,6 @@ a.label:hover { color: var(--ink); }
 .prose a { text-decoration: underline; text-decoration-color: var(--faint); text-decoration-thickness: 1px; text-underline-offset: 3px; }
 .prose a:hover { text-decoration-color: var(--ink); }
 /* Links page: same blue as article titles */
-.page-links .prose a { color: var(--title-link); }
-.page-links .prose a:hover { color: var(--title-link-hover); }
 .prose img { display: block; margin: 2em auto; border-radius: 6px; }
 .prose blockquote { margin: 1.6em 0; padding-left: 1.1em; border-left: 3px solid var(--rule-strong); color: var(--muted); }
 .prose ul, .prose ol { padding-left: 1.3em; margin: 0 0 1.25em; }
@@ -213,6 +214,8 @@ a.label:hover { color: var(--ink); }
   .masthead .name { font-size: 38px; }
   .masthead nav { gap: 0 16px; font-size: 13px; padding-bottom: 6px; }
   .masthead nav a { padding: 5px 0 6px; }
+  .masthead nav a.after-divider { margin-left: 16px; }
+  .masthead nav a.after-divider::before { left: -16px; top: calc(5px + 0.5lh - 6px); height: 12px; }
   .featured p { font-size: 17.5px; }
   .row.two, .row.three { grid-template-columns: 1fr; }
   .row.two > .story:first-child { padding-right: 0; border-right: 0; border-bottom: 1px solid var(--rule); }
