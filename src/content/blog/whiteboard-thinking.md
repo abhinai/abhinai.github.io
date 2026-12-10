@@ -3,9 +3,10 @@ title: "Whiteboard Thinking"
 date: "2026-12-09T16:43:22-08:00"
 category: "Reflections"
 weight: 2
+description: "About 17 years into my engineering career, I realized something very interesting. If before starting to work on a project I forced myself to stare at a whiteboard for a few hours, magic happened!"
 ---
 
-About 17 years into my engineering career, I realized something very interesting. If before starting to work on a project I forced myself to stare at a whiteboard for a few hours and work out everything down to the last detail, almost as if I was doing the project but without having written a single line of code, I was amazed at how simple everything became in the end.
+About 17 years into my engineering career, I realized something very interesting. If before starting to work on a project I forced myself to stare at a whiteboard for a few hours, magic happened! If I work out everything down to the last detail, almost as if I was doing the project but without having written a single line of code, I was amazed at how simple everything became in the end.
 
 Many times I would end up writing code that was pretty much bug free from day one. Many other times I would end up with a very different solution than what I had originally started with. And sometimes I would realize that I didn't even need to do the project in the first place!
 
