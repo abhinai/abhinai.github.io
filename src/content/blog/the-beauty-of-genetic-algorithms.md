@@ -3,7 +3,6 @@ title: "The beauty of Genetic Algorithms"
 date: "2026-09-07T02:20:44.000Z"
 category: "Technology"
 description: "A colleague once told me, when you have no idea how to solve a problem, you should use Genetic Algorithms. It is a class of algorithms that attempt to solve a…"
-featured: true
 source: "https://medium.com/@abhinai/the-beauty-of-genetic-algorithms-fde052d51677"
 sourceName: "Medium"
 weight: 2

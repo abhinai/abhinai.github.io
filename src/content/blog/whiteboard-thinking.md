@@ -4,6 +4,7 @@ date: "2026-12-09T16:43:22-08:00"
 category: "Reflections"
 weight: 2
 description: "About 17 years into my engineering career, I realized something very interesting. If before starting to work on a project I forced myself to stare at a whiteboard for a few hours, magic happened!"
+featured: true
 ---
 
 About 17 years into my engineering career, I realized something very interesting. If before starting to work on a project I forced myself to stare at a whiteboard for a few hours, magic happened! If I work out everything down to the last detail, almost as if I was doing the project but without having written a single line of code, I was amazed at how simple everything became in the end.
